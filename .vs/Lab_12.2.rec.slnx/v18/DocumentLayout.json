@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Student\\Lab_12.2.rec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1723FD3C-92BD-E27E-67A3-92BABFB90E1A}|UnitTest\\UnitTest.vcxproj|D:\\Student\\Lab_12.2.rec\\UnitTest\\UnitTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1723FD3C-92BD-E27E-67A3-92BABFB90E1A}|UnitTest\\UnitTest.vcxproj|solutionrelative:UnitTest\\UnitTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7C8507B-413E-4126-A24E-8073046E257E}|Lab_12.2.rec\\Lab_12.2.rec.vcxproj|D:\\Student\\Lab_12.2.rec\\Lab_12.2.rec\\Lab_12.2.rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B7C8507B-413E-4126-A24E-8073046E257E}|Lab_12.2.rec\\Lab_12.2.rec.vcxproj|solutionrelative:Lab_12.2.rec\\Lab_12.2.rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest.cpp",
+              "DocumentMoniker": "D:\\Student\\Lab_12.2.rec\\UnitTest\\UnitTest.cpp",
+              "RelativeDocumentMoniker": "UnitTest\\UnitTest.cpp",
+              "ToolTip": "D:\\Student\\Lab_12.2.rec\\UnitTest\\UnitTest.cpp",
+              "RelativeToolTip": "UnitTest\\UnitTest.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-19T14:44:34.049Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab_12.2.rec.cpp",
+              "DocumentMoniker": "D:\\Student\\Lab_12.2.rec\\Lab_12.2.rec\\Lab_12.2.rec.cpp",
+              "RelativeDocumentMoniker": "Lab_12.2.rec\\Lab_12.2.rec.cpp",
+              "ToolTip": "D:\\Student\\Lab_12.2.rec\\Lab_12.2.rec\\Lab_12.2.rec.cpp",
+              "RelativeToolTip": "Lab_12.2.rec\\Lab_12.2.rec.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-19T14:20:54.667Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
